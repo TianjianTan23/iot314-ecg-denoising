@@ -1,0 +1,197 @@
+0h (672512) map
+I (195) esp_image: segment 1: paddr=000b4328 vaddr=3fc91d00 size=03690h ( 13968) load
+I (198) esp_image: segment 2: paddr=000b79c0 vaddr=40374000 size=08658h ( 34392) load
+I (206) esp_image: segment 3: paddr=000c0020 vaddr=42000020 size=2707ch (159868) map
+I (236) esp_image: segment 4: paddr=000e70a4 vaddr=4037c658 size=05630h ( 22064) load
+I (241) esp_image: segment 5: paddr=000ec6dc vaddr=50000000 size=00024h (    36) load
+I (248) boot: Loaded app from partition at offset 0x10000
+I (257) octal_psram: vendor id    : 0x0d (AP)
+I (257) octal_psram: dev id       : 0x02 (generation 3)
+I (258) octal_psram: density      : 0x03 (64 Mbit)
+I (260) octal_psram: good-die     : 0x01 (Pass)
+I (264) octal_psram: Latency      : 0x01 (Fixed)
+I (268) octal_psram: VCC          : 0x01 (3V)
+I (272) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (277) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (282) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (287) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (292) octal_psram: DriveStrength: 0x00 (1/1)
+I (296) MSPI Timing: Enter psram timing tuning
+I (301) esp_psram: Found 8MB PSRAM device
+I (304) esp_psram: Speed: 80MHz
+I (307) cpu_start: Multicore app
+I (742) esp_psram: SPI SRAM memory test OK
+I (751) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (751) cpu_start: Pro cpu start user code
+I (751) cpu_start: cpu freq: 160000000 Hz
+I (753) app_init: Application information:
+I (757) app_init: Project name:     tfc_b34_rt
+I (761) app_init: App version:      1
+I (764) app_init: Compile time:     Dec 30 2026 07:15:35
+I (769) app_init: ELF file SHA256:  b6f6e0c20...
+I (774) app_init: ESP-IDF:          v6.1.1
+I (777) efuse_init: Min chip rev:     v0.0
+I (781) efuse_init: Max chip rev:     v0.99
+I (785) efuse_init: Chip rev:         v0.2
+I (789) heap_init: Initializing. RAM available for dynamic allocation:
+I (795) heap_init: At 3FCAF430 len 0003A2E0 (232 KiB): RAM
+I (801) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (806) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (811) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (816) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (824) spi_flash: detected chip: generic
+I (826) spi_flash: flash io: dio
+I (830) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (836) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (843) main_task: Started on CPU0
+I (863) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (863) main_task: Calling app_main()
+SEG_BOOT B34_W8A8_ONLY cpu=160MHz wifi=off opt=debug arena_cap=98304
+RT_W8_ARENA used=70556 loc=INTERNAL_SRAM cap=98304
+RT_MODEL_EMBEDDED out_scale=0.006927978713065 out_zp=16 in_scale=0.007843137718737 in_zp=-1
+RT_ARENA used=70556
+RT_ROUND_START round=1 order=W8A8
+RT_WARMUP method=W8A8 pre_us=674738 inv_us=37819 rec_us=372007 proc_us=1084564 inv_st=0
+RT_MEM_BEFORE method=W8A8 free_int=78263 free_psram=8356968 min_int=70812 min_psram=8356968
+RT_METHOD_START method=W8A8 t0_us=1251341
+RT_WIN m=0 win=0 t_fill=11248674 t0=11248697 t1=11922553 t2=11960571 t3=12332632 pre_us=673856 inv_us=38018 rec_us=372061 proc_us=1083935 e2e_us=1083958 wait_us=2919 inv_st=0 finite=1 ycrc=ad56c353
+RT_WIN m=0 win=1 t_fill=21248674 t0=21248695 t1=21920696 t2=21958748 t3=22330842 pre_us=672001 inv_us=38052 rec_us=372094 proc_us=1082147 e2e_us=1082168 wait_us=105 inv_st=0 finite=1 ycrc=c27916d8
+RT_WIN m=0 win=2 t_fill=31248674 t0=31248695 t1=31919498 t2=31957504 t3=32329524 pre_us=670803 inv_us=38006 rec_us=372020 proc_us=1080829 e2e_us=1080850 wait_us=105 inv_st=0 finite=1 ycrc=b88f2519
+RT_WIN m=0 win=3 t_fill=41248674 t0=41248695 t1=41919906 t2=41957909 t3=42329792 pre_us=671211 inv_us=38003 rec_us=371883 proc_us=1081097 e2e_us=1081118 wait_us=105 inv_st=0 finite=1 ycrc=d636aa75
+RT_WIN m=0 win=4 t_fill=51248674 t0=51248695 t1=51921828 t2=51959885 t3=52332003 pre_us=673133 inv_us=38057 rec_us=372118 proc_us=1083308 e2e_us=1083329 wait_us=106 inv_st=0 finite=1 ycrc=b5a8a637
+RT_WIN m=0 win=5 t_fill=61248674 t0=61248695 t1=61921510 t2=61959549 t3=62331612 pre_us=672815 inv_us=38039 rec_us=372063 proc_us=1082917 e2e_us=1082938 wait_us=105 inv_st=0 finite=1 ycrc=5f4a2d5f
+RT_WIN m=0 win=6 t_fill=71248674 t0=71248695 t1=71921400 t2=71959407 t3=72331383 pre_us=672705 inv_us=38007 rec_us=371976 proc_us=1082688 e2e_us=1082709 wait_us=105 inv_st=0 finite=1 ycrc=a3289e92
+RT_WIN m=0 win=7 t_fill=81248674 t0=81248695 t1=81918878 t2=81956900 t3=82329016 pre_us=670183 inv_us=38022 rec_us=372116 proc_us=1080321 e2e_us=1080342 wait_us=106 inv_st=0 finite=1 ycrc=9784f68f
+RT_WIN m=0 win=8 t_fill=91248674 t0=91248695 t1=91920739 t2=91958822 t3=92330718 pre_us=672044 inv_us=38083 rec_us=371896 proc_us=1082023 e2e_us=1082044 wait_us=105 inv_st=0 finite=1 ycrc=6bb70d58
+RT_WIN m=0 win=9 t_fill=101248674 t0=101248695 t1=101919128 t2=101957154 t3=102329090 pre_us=670433 inv_us=38026 rec_us=371936 proc_us=1080395 e2e_us=1080416 wait_us=105 inv_st=0 finite=1 ycrc=bff64b26
+RT_WIN m=0 win=10 t_fill=111248674 t0=111248695 t1=111918755 t2=111956768 t3=112328751 pre_us=670060 inv_us=38013 rec_us=371983 proc_us=1080056 e2e_us=1080077 wait_us=107 inv_st=0 finite=1 ycrc=afd1312c
+RT_WIN m=0 win=11 t_fill=121248674 t0=121248695 t1=121918978 t2=121957006 t3=122328857 pre_us=670283 inv_us=38028 rec_us=371851 proc_us=1080162 e2e_us=1080183 wait_us=105 inv_st=0 finite=1 ycrc=baff08c0
+RT_WIN m=0 win=12 t_fill=131248675 t0=131248695 t1=131920779 t2=131958810 t3=132330763 pre_us=672084 inv_us=38031 rec_us=371953 proc_us=1082068 e2e_us=1082088 wait_us=105 inv_st=0 finite=1 ycrc=7125e1e9
+RT_WIN m=0 win=13 t_fill=141248674 t0=141248695 t1=141920724 t2=141958753 t3=142330627 pre_us=672029 inv_us=38029 rec_us=371874 proc_us=1081932 e2e_us=1081953 wait_us=107 inv_st=0 finite=1 ycrc=78aa7066
+RT_WIN m=0 win=14 t_fill=151248674 t0=151248695 t1=151922167 t2=151960192 t3=152332147 pre_us=673472 inv_us=38025 rec_us=371955 proc_us=1083452 e2e_us=1083473 wait_us=107 inv_st=0 finite=1 ycrc=1ddd5419
+RT_WIN m=0 win=15 t_fill=161248674 t0=161248695 t1=161919514 t2=161957550 t3=162329389 pre_us=670819 inv_us=38036 rec_us=371839 proc_us=1080694 e2e_us=1080715 wait_us=105 inv_st=0 finite=1 ycrc=7b5991a0
+RT_WIN m=0 win=16 t_fill=171248674 t0=171248695 t1=171923065 t2=171961134 t3=172333277 pre_us=674370 inv_us=38069 rec_us=372143 proc_us=1084582 e2e_us=1084603 wait_us=107 inv_st=0 finite=1 ycrc=90c7dfc0
+RT_WIN m=0 win=17 t_fill=181248674 t0=181248695 t1=181920868 t2=181958899 t3=182331003 pre_us=672173 inv_us=38031 rec_us=372104 proc_us=1082308 e2e_us=1082329 wait_us=105 inv_st=0 finite=1 ycrc=c259245a
+RT_WIN m=0 win=18 t_fill=191248674 t0=191248695 t1=191919800 t2=191957808 t3=192329976 pre_us=671105 inv_us=38008 rec_us=372168 proc_us=1081281 e2e_us=1081302 wait_us=105 inv_st=0 finite=1 ycrc=dbf09e5a
+RT_WIN m=0 win=19 t_fill=201248674 t0=201248695 t1=201920347 t2=201958363 t3=202330179 pre_us=671652 inv_us=38016 rec_us=371816 proc_us=1081484 e2e_us=1081505 wait_us=107 inv_st=0 finite=1 ycrc=e68d48da
+RT_WIN m=0 win=20 t_fill=211248674 t0=211248695 t1=211921535 t2=211959595 t3=212331751 pre_us=672840 inv_us=38060 rec_us=372156 proc_us=1083056 e2e_us=1083077 wait_us=105 inv_st=0 finite=1 ycrc=5d1d7580
+RT_WIN m=0 win=21 t_fill=221248674 t0=221248695 t1=221919714 t2=221957767 t3=222329867 pre_us=671019 inv_us=38053 rec_us=372100 proc_us=1081172 e2e_us=1081193 wait_us=105 inv_st=0 finite=1 ycrc=92eff5da
+RT_WIN m=0 win=22 t_fill=231248674 t0=231248695 t1=231920243 t2=231958280 t3=232330366 pre_us=671548 inv_us=38037 rec_us=372086 proc_us=1081671 e2e_us=1081692 wait_us=107 inv_st=0 finite=1 ycrc=177ca320
+RT_WIN m=0 win=23 t_fill=241248674 t0=241248695 t1=241919706 t2=241957738 t3=242329861 pre_us=671011 inv_us=38032 rec_us=372123 proc_us=1081166 e2e_us=1081187 wait_us=107 inv_st=0 finite=1 ycrc=61567e0e
+RT_WIN m=0 win=24 t_fill=251248674 t0=251248695 t1=251920849 t2=251958885 t3=252330662 pre_us=672154 inv_us=38036 rec_us=371777 proc_us=1081967 e2e_us=1081988 wait_us=105 inv_st=0 finite=1 ycrc=692b473e
+RT_WIN m=0 win=25 t_fill=261248675 t0=261248695 t1=261922125 t2=261960180 t3=262331985 pre_us=673430 inv_us=38055 rec_us=371805 proc_us=1083290 e2e_us=1083310 wait_us=107 inv_st=0 finite=1 ycrc=263257a3
+RT_WIN m=0 win=26 t_fill=271248674 t0=271248695 t1=271921428 t2=271959455 t3=272330960 pre_us=672733 inv_us=38027 rec_us=371505 proc_us=1082265 e2e_us=1082286 wait_us=105 inv_st=0 finite=1 ycrc=475f5a7f
+RT_WIN m=0 win=27 t_fill=281248674 t0=281248695 t1=281918459 t2=281956468 t3=282328242 pre_us=669764 inv_us=38009 rec_us=371774 proc_us=1079547 e2e_us=1079568 wait_us=105 inv_st=0 finite=1 ycrc=129c2dc0
+RT_WIN m=0 win=28 t_fill=291248674 t0=291248695 t1=291920919 t2=291959000 t3=292330993 pre_us=672224 inv_us=38081 rec_us=371993 proc_us=1082298 e2e_us=1082319 wait_us=106 inv_st=0 finite=1 ycrc=0055211d
+RT_WIN m=0 win=29 t_fill=301248674 t0=301248695 t1=301920934 t2=301958983 t3=302331109 pre_us=672239 inv_us=38049 rec_us=372126 proc_us=1082414 e2e_us=1082435 wait_us=105 inv_st=0 finite=1 ycrc=7e7eff4f
+RT_WIN m=0 win=30 t_fill=311248674 t0=311248695 t1=311919881 t2=311957900 t3=312329891 pre_us=671186 inv_us=38019 rec_us=371991 proc_us=1081196 e2e_us=1081217 wait_us=105 inv_st=0 finite=1 ycrc=14104b34
+RT_WIN m=0 win=31 t_fill=321248674 t0=321248695 t1=321918795 t2=321956815 t3=322328843 pre_us=670100 inv_us=38020 rec_us=372028 proc_us=1080148 e2e_us=1080169 wait_us=106 inv_st=0 finite=1 ycrc=3944e301
+RT_WIN m=0 win=32 t_fill=331248674 t0=331248695 t1=331922373 t2=331960415 t3=332332416 pre_us=673678 inv_us=38042 rec_us=372001 proc_us=1083721 e2e_us=1083742 wait_us=105 inv_st=0 finite=1 ycrc=cd6c6f94
+RT_WIN m=0 win=33 t_fill=341248674 t0=341248695 t1=341919068 t2=341957121 t3=342329063 pre_us=670373 inv_us=38053 rec_us=371942 proc_us=1080368 e2e_us=1080389 wait_us=105 inv_st=0 finite=1 ycrc=387283af
+RT_WIN m=0 win=34 t_fill=351248674 t0=351248695 t1=351918841 t2=351956876 t3=352328850 pre_us=670146 inv_us=38035 rec_us=371974 proc_us=1080155 e2e_us=1080176 wait_us=106 inv_st=0 finite=1 ycrc=9488a5d4
+RT_WIN m=0 win=35 t_fill=361248674 t0=361248695 t1=361921018 t2=361959034 t3=362330892 pre_us=672323 inv_us=38016 rec_us=371858 proc_us=1082197 e2e_us=1082218 wait_us=105 inv_st=0 finite=1 ycrc=2b3180c2
+RT_WIN m=0 win=36 t_fill=371248674 t0=371248695 t1=371920090 t2=371958140 t3=372330034 pre_us=671395 inv_us=38050 rec_us=371894 proc_us=1081339 e2e_us=1081360 wait_us=105 inv_st=0 finite=1 ycrc=8f312209
+RT_WIN m=0 win=37 t_fill=381248674 t0=381248695 t1=381921413 t2=381959457 t3=382331321 pre_us=672718 inv_us=38044 rec_us=371864 proc_us=1082626 e2e_us=1082647 wait_us=106 inv_st=0 finite=1 ycrc=9cfc2a21
+RT_WIN m=0 win=38 t_fill=391248675 t0=391248695 t1=391918589 t2=391956628 t3=392328606 pre_us=669894 inv_us=38039 rec_us=371978 proc_us=1079911 e2e_us=1079931 wait_us=105 inv_st=0 finite=1 ycrc=6e3916a6
+RT_WIN m=0 win=39 t_fill=401248674 t0=401248695 t1=401919826 t2=401957754 t3=402329587 pre_us=671131 inv_us=37928 rec_us=371833 proc_us=1080892 e2e_us=1080913 wait_us=105 inv_st=0 finite=1 ycrc=2ff9714f
+RT_METHOD_DONE method=W8A8 wins=40 drops=0 duplicates=0 disorder=0 qfull=0 overwrite=0 qdepth_max=1 backlog_max=0 deadline_miss=0 valid_samples=144000 fatal=0
+RT_METHOD_TIMING method=W8A8 sample_rate_hz=360.002534 mean_period_us=2777.758 max_late_us=2919 pre_mean_us=671728.4 inv_mean_us=38032.1 rec_mean_us=371966.4 proc_mean_us=1081726.9 proc_median_us=1081932 proc_p95_us=1083721 proc_max_us=1084582 e2e_max_us=1084603 pass=1
+RT_MEM_AFTER method=W8A8 free_int=78263 free_psram=8356968 min_int=70812 min_psram=8356968
+RT_ROUND_DONE round=1
+RT_ROUND_START round=2 order=W8A8
+RT_WARMUP method=W8A8 pre_us=674599 inv_us=37684 rec_us=372006 proc_us=1084289 inv_st=0
+RT_MEM_BEFORE method=W8A8 free_int=78263 free_psram=8356968 min_int=70812 min_psram=8356968
+RT_METHOD_START method=W8A8 t0_us=403700948
+RT_WIN m=0 win=40 t_fill=413698283 t0=413698305 t1=414372152 t2=414410207 t3=414782261 pre_us=673847 inv_us=38055 rec_us=372054 proc_us=1083956 e2e_us=1083978 wait_us=2921 inv_st=0 finite=1 ycrc=ad56c353
+RT_WIN m=0 win=41 t_fill=423698283 t0=423698303 t1=424370309 t2=424408335 t3=424780427 pre_us=672006 inv_us=38026 rec_us=372092 proc_us=1082124 e2e_us=1082144 wait_us=106 inv_st=0 finite=1 ycrc=c27916d8
+RT_WIN m=0 win=42 t_fill=433698283 t0=433698304 t1=434369104 t2=434407094 t3=434779113 pre_us=670800 inv_us=37990 rec_us=372019 proc_us=1080809 e2e_us=1080830 wait_us=106 inv_st=0 finite=1 ycrc=b88f2519
+RT_WIN m=0 win=43 t_fill=443698283 t0=443698303 t1=444369516 t2=444407519 t3=444779398 pre_us=671213 inv_us=38003 rec_us=371879 proc_us=1081095 e2e_us=1081115 wait_us=106 inv_st=0 finite=1 ycrc=d636aa75
+RT_WIN m=0 win=44 t_fill=453698283 t0=453698304 t1=454371435 t2=454409479 t3=454781593 pre_us=673131 inv_us=38044 rec_us=372114 proc_us=1083289 e2e_us=1083310 wait_us=108 inv_st=0 finite=1 ycrc=b5a8a637
+RT_WIN m=0 win=45 t_fill=463698283 t0=463698304 t1=464371116 t2=464409149 t3=464781212 pre_us=672812 inv_us=38033 rec_us=372063 proc_us=1082908 e2e_us=1082929 wait_us=107 inv_st=0 finite=1 ycrc=5f4a2d5f
+RT_WIN m=0 win=46 t_fill=473698283 t0=473698303 t1=474371006 t2=474408999 t3=474780970 pre_us=672703 inv_us=37993 rec_us=371971 proc_us=1082667 e2e_us=1082687 wait_us=106 inv_st=0 finite=1 ycrc=a3289e92
+RT_WIN m=0 win=47 t_fill=483698283 t0=483698303 t1=484368481 t2=484406496 t3=484778617 pre_us=670178 inv_us=38015 rec_us=372121 proc_us=1080314 e2e_us=1080334 wait_us=108 inv_st=0 finite=1 ycrc=9784f68f
+RT_WIN m=0 win=48 t_fill=493698283 t0=493698304 t1=494370345 t2=494408418 t3=494780316 pre_us=672041 inv_us=38073 rec_us=371898 proc_us=1082012 e2e_us=1082033 wait_us=106 inv_st=0 finite=1 ycrc=6bb70d58
+RT_WIN m=0 win=49 t_fill=503698283 t0=503698304 t1=504368734 t2=504406760 t3=504778692 pre_us=670430 inv_us=38026 rec_us=371932 proc_us=1080388 e2e_us=1080409 wait_us=106 inv_st=0 finite=1 ycrc=bff64b26
+RT_WIN m=0 win=50 t_fill=513698283 t0=513698304 t1=514368361 t2=514406356 t3=514778347 pre_us=670057 inv_us=37995 rec_us=371991 proc_us=1080043 e2e_us=1080064 wait_us=107 inv_st=0 finite=1 ycrc=afd1312c
+RT_WIN m=0 win=51 t_fill=523698283 t0=523698304 t1=524368584 t2=524406605 t3=524778458 pre_us=670280 inv_us=38021 rec_us=371853 proc_us=1080154 e2e_us=1080175 wait_us=107 inv_st=0 finite=1 ycrc=baff08c0
+RT_WIN m=0 win=52 t_fill=533698283 t0=533698304 t1=534370390 t2=534408408 t3=534780361 pre_us=672086 inv_us=38018 rec_us=371953 proc_us=1082057 e2e_us=1082078 wait_us=106 inv_st=0 finite=1 ycrc=7125e1e9
+RT_WIN m=0 win=53 t_fill=543698282 t0=543698303 t1=544370331 t2=544408356 t3=544780225 pre_us=672028 inv_us=38025 rec_us=371869 proc_us=1081922 e2e_us=1081943 wait_us=108 inv_st=0 finite=1 ycrc=78aa7066
+RT_WIN m=0 win=54 t_fill=553698283 t0=553698304 t1=554371775 t2=554409787 t3=554781740 pre_us=673471 inv_us=38012 rec_us=371953 proc_us=1083436 e2e_us=1083457 wait_us=108 inv_st=0 finite=1 ycrc=1ddd5419
+RT_WIN m=0 win=55 t_fill=563698283 t0=563698303 t1=564369120 t2=564407150 t3=564778989 pre_us=670817 inv_us=38030 rec_us=371839 proc_us=1080686 e2e_us=1080706 wait_us=106 inv_st=0 finite=1 ycrc=7b5991a0
+RT_WIN m=0 win=56 t_fill=573698283 t0=573698304 t1=574372670 t2=574410728 t3=574782867 pre_us=674366 inv_us=38058 rec_us=372139 proc_us=1084563 e2e_us=1084584 wait_us=108 inv_st=0 finite=1 ycrc=90c7dfc0
+RT_WIN m=0 win=57 t_fill=583698283 t0=583698304 t1=584370473 t2=584408507 t3=584780609 pre_us=672169 inv_us=38034 rec_us=372102 proc_us=1082305 e2e_us=1082326 wait_us=106 inv_st=0 finite=1 ycrc=c259245a
+RT_WIN m=0 win=58 t_fill=593698283 t0=593698304 t1=594369405 t2=594407401 t3=594779569 pre_us=671101 inv_us=37996 rec_us=372168 proc_us=1081265 e2e_us=1081286 wait_us=106 inv_st=0 finite=1 ycrc=dbf09e5a
+RT_WIN m=0 win=59 t_fill=603698283 t0=603698304 t1=604369953 t2=604407970 t3=604779783 pre_us=671649 inv_us=38017 rec_us=371813 proc_us=1081479 e2e_us=1081500 wait_us=108 inv_st=0 finite=1 ycrc=e68d48da
+RT_WIN m=0 win=60 t_fill=613698283 t0=613698303 t1=614371142 t2=614409190 t3=614781345 pre_us=672839 inv_us=38048 rec_us=372155 proc_us=1083042 e2e_us=1083062 wait_us=106 inv_st=0 finite=1 ycrc=5d1d7580
+RT_WIN m=0 win=61 t_fill=623698283 t0=623698304 t1=624369320 t2=624407372 t3=624779472 pre_us=671016 inv_us=38052 rec_us=372100 proc_us=1081168 e2e_us=1081189 wait_us=106 inv_st=0 finite=1 ycrc=92eff5da
+RT_WIN m=0 win=62 t_fill=633698283 t0=633698304 t1=634369852 t2=634407878 t3=634779961 pre_us=671548 inv_us=38026 rec_us=372083 proc_us=1081657 e2e_us=1081678 wait_us=108 inv_st=0 finite=1 ycrc=177ca320
+RT_WIN m=0 win=63 t_fill=643698283 t0=643698304 t1=644369310 t2=644407340 t3=644779461 pre_us=671006 inv_us=38030 rec_us=372121 proc_us=1081157 e2e_us=1081178 wait_us=109 inv_st=0 finite=1 ycrc=61567e0e
+RT_WIN m=0 win=64 t_fill=653698283 t0=653698304 t1=654370454 t2=654408486 t3=654780262 pre_us=672150 inv_us=38032 rec_us=371776 proc_us=1081958 e2e_us=1081979 wait_us=106 inv_st=0 finite=1 ycrc=692b473e
+RT_WIN m=0 win=65 t_fill=663698283 t0=663698304 t1=664371732 t2=664409766 t3=664781562 pre_us=673428 inv_us=38034 rec_us=371796 proc_us=1083258 e2e_us=1083279 wait_us=108 inv_st=0 finite=1 ycrc=263257a3
+RT_WIN m=0 win=66 t_fill=673698283 t0=673698304 t1=674371032 t2=674409044 t3=674780554 pre_us=672728 inv_us=38012 rec_us=371510 proc_us=1082250 e2e_us=1082271 wait_us=107 inv_st=0 finite=1 ycrc=475f5a7f
+RT_WIN m=0 win=67 t_fill=683698283 t0=683698303 t1=684368065 t2=684406074 t3=684777849 pre_us=669762 inv_us=38009 rec_us=371775 proc_us=1079546 e2e_us=1079566 wait_us=106 inv_st=0 finite=1 ycrc=129c2dc0
+RT_WIN m=0 win=68 t_fill=693698282 t0=693698303 t1=694370524 t2=694408598 t3=694780585 pre_us=672221 inv_us=38074 rec_us=371987 proc_us=1082282 e2e_us=1082303 wait_us=108 inv_st=0 finite=1 ycrc=0055211d
+RT_WIN m=0 win=69 t_fill=703698283 t0=703698304 t1=704370541 t2=704408591 t3=704780713 pre_us=672237 inv_us=38050 rec_us=372122 proc_us=1082409 e2e_us=1082430 wait_us=106 inv_st=0 finite=1 ycrc=7e7eff4f
+RT_WIN m=0 win=70 t_fill=713698283 t0=713698304 t1=714369489 t2=714407496 t3=714779487 pre_us=671185 inv_us=38007 rec_us=371991 proc_us=1081183 e2e_us=1081204 wait_us=107 inv_st=0 finite=1 ycrc=14104b34
+RT_WIN m=0 win=71 t_fill=723698283 t0=723698303 t1=724368404 t2=724406407 t3=724778445 pre_us=670101 inv_us=38003 rec_us=372038 proc_us=1080142 e2e_us=1080162 wait_us=108 inv_st=0 finite=1 ycrc=3944e301
+RT_WIN m=0 win=72 t_fill=733698283 t0=733698304 t1=734371977 t2=734410008 t3=734782011 pre_us=673673 inv_us=38031 rec_us=372003 proc_us=1083707 e2e_us=1083728 wait_us=106 inv_st=0 finite=1 ycrc=cd6c6f94
+RT_WIN m=0 win=73 t_fill=743698283 t0=743698304 t1=744368674 t2=744406726 t3=744778665 pre_us=670370 inv_us=38052 rec_us=371939 proc_us=1080361 e2e_us=1080382 wait_us=106 inv_st=0 finite=1 ycrc=387283af
+RT_WIN m=0 win=74 t_fill=753698283 t0=753698304 t1=754368450 t2=754406465 t3=754778445 pre_us=670146 inv_us=38015 rec_us=371980 proc_us=1080141 e2e_us=1080162 wait_us=108 inv_st=0 finite=1 ycrc=9488a5d4
+RT_WIN m=0 win=75 t_fill=763698283 t0=763698304 t1=764370629 t2=764408651 t3=764780507 pre_us=672325 inv_us=38022 rec_us=371856 proc_us=1082203 e2e_us=1082224 wait_us=107 inv_st=0 finite=1 ycrc=2b3180c2
+RT_WIN m=0 win=76 t_fill=773698283 t0=773698304 t1=774369697 t2=774407738 t3=774779629 pre_us=671393 inv_us=38041 rec_us=371891 proc_us=1081325 e2e_us=1081346 wait_us=106 inv_st=0 finite=1 ycrc=8f312209
+RT_WIN m=0 win=77 t_fill=783698283 t0=783698304 t1=784371020 t2=784409065 t3=784780928 pre_us=672716 inv_us=38045 rec_us=371863 proc_us=1082624 e2e_us=1082645 wait_us=108 inv_st=0 finite=1 ycrc=9cfc2a21
+RT_WIN m=0 win=78 t_fill=793698283 t0=793698304 t1=794368198 t2=794406221 t3=794778204 pre_us=669894 inv_us=38023 rec_us=371983 proc_us=1079900 e2e_us=1079921 wait_us=106 inv_st=0 finite=1 ycrc=6e3916a6
+RT_WIN m=0 win=79 t_fill=803698283 t0=803698304 t1=804369432 t2=804407360 t3=804779193 pre_us=671128 inv_us=37928 rec_us=371833 proc_us=1080889 e2e_us=1080910 wait_us=106 inv_st=0 finite=1 ycrc=2ff9714f
+RT_METHOD_DONE method=W8A8 wins=40 drops=0 duplicates=0 disorder=0 qfull=0 overwrite=0 qdepth_max=1 backlog_max=0 deadline_miss=0 valid_samples=144000 fatal=0
+RT_METHOD_TIMING method=W8A8 sample_rate_hz=360.002534 mean_period_us=2777.758 max_late_us=2921 pre_mean_us=671726.3 inv_mean_us=38024.9 rec_mean_us=371965.6 proc_mean_us=1081716.9 proc_median_us=1081922 proc_p95_us=1083707 proc_max_us=1084563 e2e_max_us=1084584 pass=1
+RT_MEM_AFTER method=W8A8 free_int=78263 free_psram=8356968 min_int=70812 min_psram=8356968
+RT_ROUND_DONE round=2
+RT_ROUND_START round=3 order=W8A8
+RT_WARMUP method=W8A8 pre_us=674599 inv_us=37685 rec_us=372007 proc_us=1084291 inv_st=0
+RT_MEM_BEFORE method=W8A8 free_int=78263 free_psram=8356968 min_int=70812 min_psram=8356968
+RT_METHOD_START method=W8A8 t0_us=806150951
+RT_WIN m=0 win=80 t_fill=816148287 t0=816148310 t1=816822158 t2=816860207 t3=817232263 pre_us=673848 inv_us=38049 rec_us=372056 proc_us=1083953 e2e_us=1083976 wait_us=2922 inv_st=0 finite=1 ycrc=ad56c353
+RT_WIN m=0 win=81 t_fill=826148287 t0=826148308 t1=826820314 t2=826858342 t3=827230434 pre_us=672006 inv_us=38028 rec_us=372092 proc_us=1082126 e2e_us=1082147 wait_us=108 inv_st=0 finite=1 ycrc=c27916d8
+RT_WIN m=0 win=82 t_fill=836148287 t0=836148308 t1=836819110 t2=836857102 t3=837229121 pre_us=670802 inv_us=37992 rec_us=372019 proc_us=1080813 e2e_us=1080834 wait_us=108 inv_st=0 finite=1 ycrc=b88f2519
+RT_WIN m=0 win=83 t_fill=846148287 t0=846148308 t1=846819521 t2=846857522 t3=847229402 pre_us=671213 inv_us=38001 rec_us=371880 proc_us=1081094 e2e_us=1081115 wait_us=108 inv_st=0 finite=1 ycrc=d636aa75
+RT_WIN m=0 win=84 t_fill=856148287 t0=856148308 t1=856821440 t2=856859486 t3=857231601 pre_us=673132 inv_us=38046 rec_us=372115 proc_us=1083293 e2e_us=1083314 wait_us=109 inv_st=0 finite=1 ycrc=b5a8a637
+RT_WIN m=0 win=85 t_fill=866148287 t0=866148308 t1=866821120 t2=866859154 t3=867231218 pre_us=672812 inv_us=38034 rec_us=372064 proc_us=1082910 e2e_us=1082931 wait_us=108 inv_st=0 finite=1 ycrc=5f4a2d5f
+RT_WIN m=0 win=86 t_fill=876148287 t0=876148308 t1=876821009 t2=876859003 t3=877230977 pre_us=672701 inv_us=37994 rec_us=371974 proc_us=1082669 e2e_us=1082690 wait_us=108 inv_st=0 finite=1 ycrc=a3289e92
+RT_WIN m=0 win=87 t_fill=886148287 t0=886148308 t1=886818486 t2=886856500 t3=887228626 pre_us=670178 inv_us=38014 rec_us=372126 proc_us=1080318 e2e_us=1080339 wait_us=109 inv_st=0 finite=1 ycrc=9784f68f
+RT_WIN m=0 win=88 t_fill=896148287 t0=896148308 t1=896820348 t2=896858419 t3=897230316 pre_us=672040 inv_us=38071 rec_us=371897 proc_us=1082008 e2e_us=1082029 wait_us=108 inv_st=0 finite=1 ycrc=6bb70d58
+RT_WIN m=0 win=89 t_fill=906148287 t0=906148308 t1=906818741 t2=906856769 t3=907228701 pre_us=670433 inv_us=38028 rec_us=371932 proc_us=1080393 e2e_us=1080414 wait_us=108 inv_st=0 finite=1 ycrc=bff64b26
+RT_WIN m=0 win=90 t_fill=916148287 t0=916148308 t1=916818368 t2=916856363 t3=917228356 pre_us=670060 inv_us=37995 rec_us=371993 proc_us=1080048 e2e_us=1080069 wait_us=108 inv_st=0 finite=1 ycrc=afd1312c
+RT_WIN m=0 win=91 t_fill=926148287 t0=926148308 t1=926818591 t2=926856620 t3=927228469 pre_us=670283 inv_us=38029 rec_us=371849 proc_us=1080161 e2e_us=1080182 wait_us=108 inv_st=0 finite=1 ycrc=baff08c0
+RT_WIN m=0 win=92 t_fill=936148287 t0=936148308 t1=936820391 t2=936858411 t3=937230364 pre_us=672083 inv_us=38020 rec_us=371953 proc_us=1082056 e2e_us=1082077 wait_us=108 inv_st=0 finite=1 ycrc=7125e1e9
+RT_WIN m=0 win=93 t_fill=946148287 t0=946148308 t1=946820334 t2=946858384 t3=947230256 pre_us=672026 inv_us=38050 rec_us=371872 proc_us=1081948 e2e_us=1081969 wait_us=110 inv_st=0 finite=1 ycrc=78aa7066
+RT_WIN m=0 win=94 t_fill=956148287 t0=956148308 t1=956821778 t2=956859771 t3=957231726 pre_us=673470 inv_us=37993 rec_us=371955 proc_us=1083418 e2e_us=1083439 wait_us=110 inv_st=0 finite=1 ycrc=1ddd5419
+RT_WIN m=0 win=95 t_fill=966148287 t0=966148308 t1=966819124 t2=966857133 t3=967228969 pre_us=670816 inv_us=38009 rec_us=371836 proc_us=1080661 e2e_us=1080682 wait_us=108 inv_st=0 finite=1 ycrc=7b5991a0
+RT_WIN m=0 win=96 t_fill=976148287 t0=976148308 t1=976822675 t2=976860713 t3=977232854 pre_us=674367 inv_us=38038 rec_us=372141 proc_us=1084546 e2e_us=1084567 wait_us=109 inv_st=0 finite=1 ycrc=90c7dfc0
+RT_WIN m=0 win=97 t_fill=986148287 t0=986148308 t1=986820480 t2=986858505 t3=987230608 pre_us=672172 inv_us=38025 rec_us=372103 proc_us=1082300 e2e_us=1082321 wait_us=108 inv_st=0 finite=1 ycrc=c259245a
+RT_WIN m=0 win=98 t_fill=996148287 t0=996148308 t1=996819411 t2=996857422 t3=997229589 pre_us=671103 inv_us=38011 rec_us=372167 proc_us=1081281 e2e_us=1081302 wait_us=108 inv_st=0 finite=1 ycrc=dbf09e5a
+RT_WIN m=0 win=99 t_fill=1006148287 t0=1006148308 t1=1006819956 t2=1006857974 t3=1007229789 pre_us=671648 inv_us=38018 rec_us=371815 proc_us=1081481 e2e_us=1081502 wait_us=109 inv_st=0 finite=1 ycrc=e68d48da
+RT_WIN m=0 win=100 t_fill=1016148287 t0=1016148308 t1=1016821147 t2=1016859196 t3=1017231352 pre_us=672839 inv_us=38049 rec_us=372156 proc_us=1083044 e2e_us=1083065 wait_us=108 inv_st=0 finite=1 ycrc=5d1d7580
+RT_WIN m=0 win=101 t_fill=1026148287 t0=1026148308 t1=1026819323 t2=1026857377 t3=1027229478 pre_us=671015 inv_us=38054 rec_us=372101 proc_us=1081170 e2e_us=1081191 wait_us=108 inv_st=0 finite=1 ycrc=92eff5da
+RT_WIN m=0 win=102 t_fill=1036148287 t0=1036148308 t1=1036819858 t2=1036857902 t3=1037229986 pre_us=671550 inv_us=38044 rec_us=372084 proc_us=1081678 e2e_us=1081699 wait_us=109 inv_st=0 finite=1 ycrc=177ca320
+RT_WIN m=0 win=103 t_fill=1046148287 t0=1046148308 t1=1046819315 t2=1046857342 t3=1047229461 pre_us=671007 inv_us=38027 rec_us=372119 proc_us=1081153 e2e_us=1081174 wait_us=110 inv_st=0 finite=1 ycrc=61567e0e
+RT_WIN m=0 win=104 t_fill=1056148287 t0=1056148308 t1=1056820460 t2=1056858500 t3=1057230277 pre_us=672152 inv_us=38040 rec_us=371777 proc_us=1081969 e2e_us=1081990 wait_us=108 inv_st=0 finite=1 ycrc=692b473e
+RT_WIN m=0 win=105 t_fill=1066148287 t0=1066148308 t1=1066821736 t2=1066859767 t3=1067231566 pre_us=673428 inv_us=38031 rec_us=371799 proc_us=1083258 e2e_us=1083279 wait_us=110 inv_st=0 finite=1 ycrc=263257a3
+RT_WIN m=0 win=106 t_fill=1076148287 t0=1076148308 t1=1076821034 t2=1076859055 t3=1077230561 pre_us=672726 inv_us=38021 rec_us=371506 proc_us=1082253 e2e_us=1082274 wait_us=108 inv_st=0 finite=1 ycrc=475f5a7f
+RT_WIN m=0 win=107 t_fill=1086148287 t0=1086148308 t1=1086818071 t2=1086856075 t3=1087227849 pre_us=669763 inv_us=38004 rec_us=371774 proc_us=1079541 e2e_us=1079562 wait_us=108 inv_st=0 finite=1 ycrc=129c2dc0
+RT_WIN m=0 win=108 t_fill=1096148287 t0=1096148308 t1=1096820533 t2=1096858605 t3=1097230598 pre_us=672225 inv_us=38072 rec_us=371993 proc_us=1082290 e2e_us=1082311 wait_us=109 inv_st=0 finite=1 ycrc=0055211d
+RT_WIN m=0 win=109 t_fill=1106148287 t0=1106148308 t1=1106820545 t2=1106858594 t3=1107230717 pre_us=672237 inv_us=38049 rec_us=372123 proc_us=1082409 e2e_us=1082430 wait_us=108 inv_st=0 finite=1 ycrc=7e7eff4f
+RT_WIN m=0 win=110 t_fill=1116148287 t0=1116148308 t1=1116819494 t2=1116857506 t3=1117229495 pre_us=671186 inv_us=38012 rec_us=371989 proc_us=1081187 e2e_us=1081208 wait_us=108 inv_st=0 finite=1 ycrc=14104b34
+RT_WIN m=0 win=111 t_fill=1126148287 t0=1126148308 t1=1126818410 t2=1126856424 t3=1127228459 pre_us=670102 inv_us=38014 rec_us=372035 proc_us=1080151 e2e_us=1080172 wait_us=109 inv_st=0 finite=1 ycrc=3944e301
+RT_WIN m=0 win=112 t_fill=1136148287 t0=1136148308 t1=1136821984 t2=1136860016 t3=1137232019 pre_us=673676 inv_us=38032 rec_us=372003 proc_us=1083711 e2e_us=1083732 wait_us=108 inv_st=0 finite=1 ycrc=cd6c6f94
+RT_WIN m=0 win=113 t_fill=1146148287 t0=1146148308 t1=1146818680 t2=1146856732 t3=1147228675 pre_us=670372 inv_us=38052 rec_us=371943 proc_us=1080367 e2e_us=1080388 wait_us=108 inv_st=0 finite=1 ycrc=387283af
+RT_WIN m=0 win=114 t_fill=1156148287 t0=1156148308 t1=1156818452 t2=1156856469 t3=1157228447 pre_us=670144 inv_us=38017 rec_us=371978 proc_us=1080139 e2e_us=1080160 wait_us=109 inv_st=0 finite=1 ycrc=9488a5d4
+RT_WIN m=0 win=115 t_fill=1166148287 t0=1166148308 t1=1166820631 t2=1166858644 t3=1167230502 pre_us=672323 inv_us=38013 rec_us=371858 proc_us=1082194 e2e_us=1082215 wait_us=108 inv_st=0 finite=1 ycrc=2b3180c2
+RT_WIN m=0 win=116 t_fill=1176148287 t0=1176148308 t1=1176819700 t2=1176857744 t3=1177229637 pre_us=671392 inv_us=38044 rec_us=371893 proc_us=1081329 e2e_us=1081350 wait_us=108 inv_st=0 finite=1 ycrc=8f312209
+RT_WIN m=0 win=117 t_fill=1186148287 t0=1186148308 t1=1186821024 t2=1186859073 t3=1187230939 pre_us=672716 inv_us=38049 rec_us=371866 proc_us=1082631 e2e_us=1082652 wait_us=109 inv_st=0 finite=1 ycrc=9cfc2a21
+RT_WIN m=0 win=118 t_fill=1196148287 t0=1196148308 t1=1196818202 t2=1196856226 t3=1197228209 pre_us=669894 inv_us=38024 rec_us=371983 proc_us=1079901 e2e_us=1079922 wait_us=108 inv_st=0 finite=1 ycrc=6e3916a6
+RT_WIN m=0 win=119 t_fill=1206148287 t0=1206148308 t1=1206819436 t2=1206857365 t3=1207229198 pre_us=671128 inv_us=37929 rec_us=371833 proc_us=1080890 e2e_us=1080911 wait_us=108 inv_st=0 finite=1 ycrc=2ff9714f
+RT_METHOD_DONE method=W8A8 wins=40 drops=0 duplicates=0 disorder=0 qfull=0 overwrite=0 qdepth_max=1 backlog_max=0 deadline_miss=0 valid_samples=144000 fatal=0
+RT_METHOD_TIMING method=W8A8 sample_rate_hz=360.002534 mean_period_us=2777.758 max_late_us=2922 pre_mean_us=671726.7 inv_mean_us=38025.6 rec_mean_us=371966.3 proc_mean_us=1081718.6 proc_median_us=1081948 proc_p95_us=1083711 proc_max_us=1084546 e2e_max_us=1084567 pass=1
+RT_MEM_AFTER method=W8A8 free_int=78263 free_psram=8356968 min_int=70812 min_psram=8356968
+RT_ROUND_DONE round=3
+RT_ALL_DONE

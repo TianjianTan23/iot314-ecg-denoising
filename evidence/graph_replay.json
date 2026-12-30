@@ -1,0 +1,22 @@
+{
+  "checkpoint": "B34",
+  "runtime": "LiteRT BUILTIN_REF, single thread",
+  "version": "2.4.1",
+  "records": 14,
+  "windows": 5012,
+  "codes": 6014400,
+  "graph_sha256_51_17": [
+    "60ce6c6c5c816c99355a651e8776f16fa803ac5ab442ed848d6116168b7ce601",
+    "72c716ad5996474b16d567f12c7401a4da889aa1c84e33bbe0ab941c402b44ef"
+  ],
+  "input_sha256": "c4c9d1c5607e5c7ae678e3bed3b9390a537c70c5ab5db149d1c13620dafad88a",
+  "archived_output_sha256": "caf8f0726dbf49acc13fce88d1c8bb3681599ed406e449348739637e125d33e3",
+  "output_sha256_51_17": [
+    "caf8f0726dbf49acc13fce88d1c8bb3681599ed406e449348739637e125d33e3",
+    "caf8f0726dbf49acc13fce88d1c8bb3681599ed406e449348739637e125d33e3"
+  ],
+  "original_vs_archive_mismatches": 0,
+  "graph_mismatches": 0,
+  "matched_windows": 5012,
+  "max_abs_code_difference": 0
+}

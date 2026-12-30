@@ -1,0 +1,13 @@
+{
+  "in_diff_total": 3,
+  "out_diff_total": 287,
+  "n_windows_in_mismatch": 3,
+  "n_windows_out_mismatch": 3,
+  "y_maxabs_mV": 0.01421499252319336,
+  "y_mean_maxabs_mV": 0.00010748767923542907,
+  "y_exact_windows": 0,
+  "board_in_sha": "43443ebbc0575619d359777067d51cba8798592964f583e03e0a92ece94ce9cc",
+  "board_out_sha": "9e4f49fc64c710716474ca99c16a6e4f7f29775829eb9c7fcfeb1c01bb882fb4",
+  "host_in_sha": "b29e599eeedea48e14010c7bb6a7a83360a85ddfbb7b936a840db430ee60b97a",
+  "host_out_sha": "315bd79c6101813828821e623b89d89997ebfb57a6c8a5e27b4099db62bc6f61"
+}

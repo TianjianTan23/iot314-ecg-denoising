@@ -1,0 +1,235 @@
+{
+  "neurokit2_version": "0.2.12",
+  "imsnr_definition": "SNR_out-SNR_in = 10*log10(sum((x-s)^2)/sum((y-s)^2)) per window, then mean; neg-gain=ImSNR<0",
+  "host_anchor_check": {
+    "neurokit2_version": "0.2.12",
+    "dev40_host": {
+      "ImSNR_mean_dB": {
+        "expected": 14.290237,
+        "got": 14.290237293080798,
+        "match": true
+      },
+      "neg_ImSNR_windows": {
+        "expected": 0,
+        "got": 0,
+        "match": true
+      }
+    },
+    "dev40_host_pass": true,
+    "sel32_host": {
+      "ImSNR_mean_dB": {
+        "expected": 12.794662,
+        "got": 12.794661864204032,
+        "match": true
+      },
+      "neg_ImSNR_windows": {
+        "expected": 7,
+        "got": 7,
+        "match": true
+      },
+      "F1": {
+        "expected": 0.829761,
+        "got": 0.8297612824533891,
+        "match": true
+      }
+    },
+    "sel32_host_pass": true,
+    "all_pass": true
+  },
+  "dev40": {
+    "name": "dev40",
+    "board_y_sha256": "25413223aacc802a851e8169b3226cae23045da7fd83f83b4cb45226fe2ad18c",
+    "clean_y_sha256": "542d50d17dd88f729af71cbde3d65905048d0de17612d8d02e73ee5af1a8af7c",
+    "noisy_x_sha256": "322c9f0e578a5fd3efc97beb4ffca9542e5b3327bd17f555f26cd22d9fdd853a",
+    "vs_clean": {
+      "SSD_mean": 12.190777903586829,
+      "MAD_mean": 0.27531014334454085,
+      "PRD_batch_pct": 27.69731204992969,
+      "CosSim_mean": 0.9599756577644805,
+      "SNR_in_mean_dB": -1.6779791418262782,
+      "SNR_out_mean_dB": 12.612258316709497,
+      "ImSNR_mean_dB": 14.290237458535774,
+      "ImSNR_std_dB": 6.150554976736045,
+      "ImSNR_min_dB": 0.3094933800691617,
+      "neg_ImSNR_windows": 0,
+      "y_finite": true,
+      "n_windows": 40,
+      "imsnr_definition": "SNR_out-SNR_in = 10*log10(sum((x-s)^2)/sum((y-s)^2)) per window, then mean",
+      "F1": 0.9633740288568259,
+      "precision": 0.9665924276169265,
+      "recall": 0.9601769911504425,
+      "TP": 434,
+      "FP": 15,
+      "FN": 18,
+      "localization_MAE_ms": 0.6784434203789043,
+      "beat_count_agreement_frac": 0.7,
+      "empty_det_peaks_windows": 0,
+      "anomalies_n": 0,
+      "tol_samples": 18,
+      "neurokit2_version": "0.2.12",
+      "peak_pipeline": "ecg_clean(neurokit)+ecg_peaks(neurokit,correct_artifacts=False)+hungarian tol=18"
+    },
+    "vs_host_pred": {
+      "host_pred_sha256": "58079c154ec7cdce281ea1a1a8293b89d911e3ff2c478ccfb37621c096b89caa",
+      "max_abs_mV": 2.980232238769531e-07,
+      "mean_max_abs_mV": 1.3883691281080245e-07,
+      "rms_max_mV": 5.235449162953393e-08,
+      "exact_windows": 0,
+      "host_ImSNR_mean_dB": 14.290237293080798,
+      "host_neg_ImSNR_windows": 0,
+      "host_F1": 0.9633740288568259
+    },
+    "host_vs_clean": {
+      "SSD_mean": 12.190778132421709,
+      "MAD_mean": 0.27531015234417283,
+      "PRD_batch_pct": 27.697312618220188,
+      "CosSim_mean": 0.9599756561578502,
+      "SNR_in_mean_dB": -1.6779791418262782,
+      "SNR_out_mean_dB": 12.612258151254522,
+      "ImSNR_mean_dB": 14.290237293080798,
+      "ImSNR_std_dB": 6.150554920256213,
+      "ImSNR_min_dB": 0.30949311341722296,
+      "neg_ImSNR_windows": 0,
+      "y_finite": true,
+      "n_windows": 40,
+      "imsnr_definition": "SNR_out-SNR_in = 10*log10(sum((x-s)^2)/sum((y-s)^2)) per window, then mean",
+      "F1": 0.9633740288568259,
+      "precision": 0.9665924276169265,
+      "recall": 0.9601769911504425,
+      "TP": 434,
+      "FP": 15,
+      "FN": 18,
+      "localization_MAE_ms": 0.6784434203789043
+    },
+    "in_codes": {
+      "board_sha256": "e18e9b59fc16aca72afc7cce7a3131cd128299dc311eec5e414e4800fc03c82c",
+      "host_sha256": "e18e9b59fc16aca72afc7cce7a3131cd128299dc311eec5e414e4800fc03c82c",
+      "diff_total": 0,
+      "identical": true
+    },
+    "out_codes": {
+      "board_sha256": "31db65f000a12e7efe32b4a7b9d7c766a4a6682d52bf580ff85be01a8936d0c7",
+      "host_sha256": "31db65f000a12e7efe32b4a7b9d7c766a4a6682d52bf580ff85be01a8936d0c7",
+      "diff_total": 0,
+      "identical": true
+    },
+    "lock_dev40_array_sha256": {
+      "X": "322c9f0e578a5fd3efc97beb4ffca9542e5b3327bd17f555f26cd22d9fdd853a",
+      "y": "542d50d17dd88f729af71cbde3d65905048d0de17612d8d02e73ee5af1a8af7c",
+      "in_codes": "e18e9b59fc16aca72afc7cce7a3131cd128299dc311eec5e414e4800fc03c82c",
+      "out_codes": "31db65f000a12e7efe32b4a7b9d7c766a4a6682d52bf580ff85be01a8936d0c7",
+      "host_pred": "58079c154ec7cdce281ea1a1a8293b89d911e3ff2c478ccfb37621c096b89caa"
+    },
+    "reverify_wave_maxabs_max": 2.980232238769531e-07
+  },
+  "note": "Host-offline scoring of board-exported waveforms. No 5012 replay. No power.",
+  "sel32": {
+    "name": "sel32",
+    "board_y_sha256": "38b6478785265828557eda505730776efc4f6da5d4bd764c1c26edb3c5e221f9",
+    "clean_y_sha256": "17255f95ecc0e4364fa353c4d70160e8d7dac9019405308483c3504d23810471",
+    "noisy_x_sha256": "6f62a6e4a09fcf15d54b6ce9e1d65c53b76b7428fb622c63d018ac6273835e25",
+    "vs_clean": {
+      "SSD_mean": 3.8538301274433464,
+      "MAD_mean": 0.13547749741933102,
+      "PRD_batch_pct": 32.84056651874131,
+      "CosSim_mean": 0.9553514802305652,
+      "SNR_in_mean_dB": -1.1725393968081288,
+      "SNR_out_mean_dB": 11.622022440665328,
+      "ImSNR_mean_dB": 12.794561837473458,
+      "ImSNR_std_dB": 5.334498295222032,
+      "ImSNR_min_dB": -3.534805109324438,
+      "neg_ImSNR_windows": 7,
+      "y_finite": true,
+      "n_windows": 358,
+      "imsnr_definition": "SNR_out-SNR_in = 10*log10(sum((x-s)^2)/sum((y-s)^2)) per window, then mean",
+      "F1": 0.8297612824533891,
+      "precision": 0.7288031833486379,
+      "recall": 0.9631877022653722,
+      "TP": 2381,
+      "FP": 886,
+      "FN": 91,
+      "localization_MAE_ms": 1.4268047972373887,
+      "beat_count_agreement_frac": 0.4776536312849162,
+      "empty_det_peaks_windows": 6,
+      "anomalies_n": 0,
+      "tol_samples": 18,
+      "neurokit2_version": "0.2.12",
+      "peak_pipeline": "ecg_clean(neurokit)+ecg_peaks(neurokit,correct_artifacts=False)+hungarian tol=18"
+    },
+    "vs_host_pred": {
+      "host_pred_sha256": "cb77fd2f451934179b5d00c61884f073578037894ff3c9495bf644d7e6960c3e",
+      "max_abs_mV": 0.01421499252319336,
+      "mean_max_abs_mV": 0.00010748767923542907,
+      "rms_max_mV": 0.0014833222143311306,
+      "exact_windows": 0,
+      "host_ImSNR_mean_dB": 12.794661864204032,
+      "host_neg_ImSNR_windows": 7,
+      "host_F1": 0.8297612824533891
+    },
+    "host_vs_clean": {
+      "SSD_mean": 3.85380276684719,
+      "MAD_mean": 0.13547749799929393,
+      "PRD_batch_pct": 32.84017003291326,
+      "CosSim_mean": 0.9553516221161665,
+      "SNR_in_mean_dB": -1.1725393968081288,
+      "SNR_out_mean_dB": 11.622122467395904,
+      "ImSNR_mean_dB": 12.794661864204032,
+      "ImSNR_std_dB": 5.334547111312564,
+      "ImSNR_min_dB": -3.534805376495836,
+      "neg_ImSNR_windows": 7,
+      "y_finite": true,
+      "n_windows": 358,
+      "imsnr_definition": "SNR_out-SNR_in = 10*log10(sum((x-s)^2)/sum((y-s)^2)) per window, then mean",
+      "F1": 0.8297612824533891,
+      "precision": 0.7288031833486379,
+      "recall": 0.9631877022653722,
+      "TP": 2381,
+      "FP": 886,
+      "FN": 91,
+      "localization_MAE_ms": 1.4268047972373887
+    },
+    "in_codes": {
+      "board_sha256": "43443ebbc0575619d359777067d51cba8798592964f583e03e0a92ece94ce9cc",
+      "host_sha256": "b29e599eeedea48e14010c7bb6a7a83360a85ddfbb7b936a840db430ee60b97a",
+      "diff_total": 3,
+      "identical": false
+    },
+    "out_codes": {
+      "board_sha256": "9e4f49fc64c710716474ca99c16a6e4f7f29775829eb9c7fcfeb1c01bb882fb4",
+      "host_sha256": "315bd79c6101813828821e623b89d89997ebfb57a6c8a5e27b4099db62bc6f61",
+      "diff_total": 287,
+      "identical": false
+    },
+    "lock_sel32_array_sha256_expected": {
+      "X": "6f62a6e4a09fcf15d54b6ce9e1d65c53b76b7428fb622c63d018ac6273835e25",
+      "y": "17255f95ecc0e4364fa353c4d70160e8d7dac9019405308483c3504d23810471",
+      "in_codes": "b29e599eeedea48e14010c7bb6a7a83360a85ddfbb7b936a840db430ee60b97a",
+      "out_codes": "315bd79c6101813828821e623b89d89997ebfb57a6c8a5e27b4099db62bc6f61",
+      "host_pred": "cb77fd2f451934179b5d00c61884f073578037894ff3c9495bf644d7e6960c3e"
+    },
+    "board_proc_us": {
+      "n": 358,
+      "mean_ms": 1082.3042849162011,
+      "p95_ms": 1084.34915,
+      "max_ms": 1085.785,
+      "min_ms": 1080.092
+    },
+    "capture_summary": {
+      "n": 358,
+      "completed": 358,
+      "wall_s": 1438.3571870326996,
+      "stats": {
+        "retries": 0,
+        "nack": 0,
+        "timeouts": 0,
+        "crc_fail": 2,
+        "resync": 3
+      },
+      "ready": "READY arena=70556 id=e5fb05c6ebfd028d",
+      "y_finite_all": true,
+      "in_sha": "43443ebbc0575619d359777067d51cba8798592964f583e03e0a92ece94ce9cc",
+      "out_sha": "9e4f49fc64c710716474ca99c16a6e4f7f29775829eb9c7fcfeb1c01bb882fb4",
+      "y_sha": "38b6478785265828557eda505730776efc4f6da5d4bd764c1c26edb3c5e221f9"
+    }
+  }
+}

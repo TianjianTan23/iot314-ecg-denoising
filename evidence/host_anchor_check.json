@@ -1,0 +1,35 @@
+{
+  "neurokit2_version": "0.2.12",
+  "dev40_host": {
+    "ImSNR_mean_dB": {
+      "expected": 14.290237,
+      "got": 14.290237293080798,
+      "match": true
+    },
+    "neg_ImSNR_windows": {
+      "expected": 0,
+      "got": 0,
+      "match": true
+    }
+  },
+  "dev40_host_pass": true,
+  "sel32_host": {
+    "ImSNR_mean_dB": {
+      "expected": 12.794662,
+      "got": 12.794661864204032,
+      "match": true
+    },
+    "neg_ImSNR_windows": {
+      "expected": 7,
+      "got": 7,
+      "match": true
+    },
+    "F1": {
+      "expected": 0.829761,
+      "got": 0.8297612824533891,
+      "match": true
+    }
+  },
+  "sel32_host_pass": true,
+  "all_pass": true
+}
